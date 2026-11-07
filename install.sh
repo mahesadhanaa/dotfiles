@@ -58,6 +58,7 @@ link() {
 }
 
 link "$DOTFILES_DIR/zsh/.zshrc" "$HOME/.zshrc"
+link "$DOTFILES_DIR/wezterm/.wezterm.lua" "$HOME/.wezterm.lua"
 
 # ---------- 6. Default shell ----------
 if [[ "$SHELL" != "$(command -v zsh)" ]]; then

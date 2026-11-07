@@ -6,6 +6,7 @@
 # ---------- DevOps: CLI ----------
 brew "go"
 brew "awscli"
+brew "node"
 
 # ---------- DevOps: Apps ----------
 cask "visual-studio-code"
