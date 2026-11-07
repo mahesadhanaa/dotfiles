@@ -7,7 +7,7 @@ Dotfiles for MacBook setup (New Company).
 | Category | Tools |
 |---|---|
 | Package manager | Homebrew |
-| DevOps | Go, Node.js, AWS CLI, Visual Studio Code, WezTerm, Oh My Zsh, Claude Code, OrbStack |
+| DevOps | Go, Node.js, AWS CLI, Docker CLI, Docker Compose, Docker Buildx, kubectl, kubectx, Visual Studio Code, WezTerm, Oh My Zsh, Claude Code, OrbStack |
 | Default | Google Chrome |
 
 ## Structure

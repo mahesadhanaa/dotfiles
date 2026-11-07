@@ -7,6 +7,11 @@
 brew "go"
 brew "awscli"
 brew "node"
+brew "kubernetes-cli"  # kubectl
+brew "kubectx"         # kubectx + kubens
+brew "docker"
+brew "docker-compose"
+brew "docker-buildx"
 
 # ---------- DevOps: Apps ----------
 cask "visual-studio-code"
